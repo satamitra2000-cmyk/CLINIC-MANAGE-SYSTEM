@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Doctor Login | Clinic Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="login-container">
+    <div class="login-card">
+      <h2>Doctor Login</h2>
+      <p class="login-subtitle">Login to view patients and add prescriptions</p>
+
+      <form onsubmit="return false;">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="Enter email" required>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="password" placeholder="Enter password" required>
+        </div>
+        <button onclick="loginUser(document.getElementById('email').value,
+                                document.getElementById('password').value,'doctor')">
+          Login
+        </button>
+
+      </form>
+
+      <div class="back-link">
+        <a href="index.html">← Back to Home</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/logger.js"></script>
+
+
+  <script type="module" src="js/auth.js"></script>
+
+</body>
+
+</html>

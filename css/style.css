@@ -1,0 +1,197 @@
+/* Root colors */
+:root {
+  --primary: #7ED1D1;
+  --secondary: #D6D6D6;
+  --background: #F7F7F7;
+  --accent: #4F7FBF;
+  --dark: #0A2E5C;
+}
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body background */
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+
+  background:
+    linear-gradient(
+      rgba(247, 247, 247, 0.55),
+      rgba(247, 247, 247, 0.55)
+    ),
+    url("../images/background.png") no-repeat center / cover;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+/* Title text */
+.title {
+  color: var(--dark);
+  font-size: 38px;
+  margin-bottom: 8px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 45px;
+  font-size: 15px;
+}
+
+/* Card wrapper */
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+/* Doctor and receptionist cards */
+.card {
+  background: rgba(79, 127, 191, 0.75);
+  backdrop-filter: blur(8px);
+  width: 330px;
+  min-height: 220px;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow:
+    0 15px 35px rgba(10, 46, 92, 0.35),
+    inset 0 1px 0 rgba(255,255,255,0.3);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 45px rgba(10, 46, 92, 0.45);
+}
+
+/* Card text */
+.card h2 {
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #e6f1ff;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+/* Buttons */
+button {
+  padding: 11px 24px;
+  border: none;
+  border-radius: 25px;
+  background: var(--dark);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #072246;
+  transform: translateY(-2px);
+}
+
+/* Login page container */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login card */
+.login-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  width: 360px;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.login-card h2 {
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 13px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid var(--secondary);
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: var(--accent);
+}
+
+/* Back link */
+.back-link {
+  margin-top: 20px;
+}
+
+.back-link a {
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.back-link a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  color: #555;
+  background-color: rgba(255, 255, 255, 0.8);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .title {
+    font-size: 30px;
+  }
+
+  .card {
+    width: 90%;
+  }
+}

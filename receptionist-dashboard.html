@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Receptionist Dashboard | Clinic Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1 class="title">Receptionist Dashboard</h1>
+    <p class="subtitle">Manage patients, tokens and billing</p>
+
+    <div class="card-wrapper">
+
+      <div class="card">
+        <h2>Add Patient</h2>
+        <p>Register new patient and generate token</p>
+        <a href="add-patient.html">
+          <button>Add Patient</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+        <h2>View Tokens</h2>
+        <p>Check waiting and completed tokens</p>
+        <a href="view-tokens.html">
+          <button>View Tokens</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+        <h2>Generate Bill</h2>
+        <p>Create bill based on prescription</p>
+        <a href="generate-bill.html">
+          <button>Generate Bill</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+        <h2>Logout</h2>
+        <p>Securely logout from the system</p>
+        <a href="index.html">
+          <button type="button" onclick="logoutUser()">Logout</button>
+
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+
+  <script type="module" src="js/auth.js"></script>
+
+</body>
+
+</html>

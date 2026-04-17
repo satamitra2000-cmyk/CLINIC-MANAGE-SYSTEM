@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Doctor Dashboard | Clinic Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Doctor Dashboard</h1>
+    <p class="subtitle">Manage patients and prescriptions</p>
+
+    <div class="card-wrapper">
+
+      <div class="card">
+        <h2>View Patients</h2>
+        <p>Check patient list and token details</p>
+        <a href="doctor-patients.html">
+        <button>View Patients</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+        <h2>Add Prescription</h2>
+        <p>Add diagnosis and medicines for patients</p>
+        <a href="add-prescription.html">
+          <button>Add Prescription</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+        <h2>Patient History</h2>
+        <p>View complete medical history</p>
+        <a href="patient-history.html">
+            <button>Patient History</button>
+          </a>
+
+      </div>
+
+      <div class="card">
+        <h2>Logout</h2>
+        <p>Securely logout from the system</p>
+        <a href="index.html">
+         <button type="button" onclick="logoutUser()">Logout</button>
+
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+
+<script type="module" src="js/auth.js"></script>
+
+
+</body>
+</html>
